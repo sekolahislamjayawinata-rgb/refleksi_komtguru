@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Refleksi dan Komitmen Guru Jayawinata</title>
+<style>
+:root{font-family:system-ui,Arial,sans-serif;color:#173e30;background:#f1f5ef}
+body{margin:0}
+main{max-width:820px;margin:24px auto;padding:30px;background:#fff;border-radius:18px;box-shadow:0 4px 22px #1235}
+h1{margin-bottom:6px;font-size:clamp(24px,4vw,35px)}
+h2{color:#13533f;border-bottom:2px solid #d7b56d;padding-bottom:8px}
+p{line-height:1.5}
+label{display:block;font-weight:650;margin:18px 0 7px}
+input,select,textarea{box-sizing:border-box;width:100%;border:1px solid #a9c2b4;border-radius:9px;padding:12px;font:inherit;background:#fcfdfb;color:#183a2e}
+textarea{resize:vertical;min-height:150px}
+section{margin:30px 0}
+button{border:0;border-radius:9px;padding:13px 18px;background:#14513f;color:white;font-weight:650;cursor:pointer;margin:8px 8px 0 0;font-size:15px}
+button:hover{filter:brightness(1.08)}
+.alt{background:#876e3c}
+.outline{background:#fff;color:#14513f;border:2px solid #14513f}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #d7b56d}
+small{color:#53675e}
+#msg{min-height:24px;margin-top:14px;font-weight:600}
+#msg.ok{color:#0a6b3f}
+#msg.err{color:#b02a2a}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;padding-top:20px;border-top:1px dashed #c9d8cf}
+.actions button{margin:0}
+@media(max-width:600px){main{margin:0;padding:18px;border-radius:0}.actions button{flex:1 1 100%}}
+@media print{body{background:white}main{margin:0;box-shadow:none;padding:0}button,.hint,.actions{display:none}textarea{min-height:125px;break-inside:avoid}section{break-inside:auto}}
+</style>
+</head>
+<body>
+<main>
+  <small>SEKOLAH ISLAM JAYAWINATA • PEMBINAAN SEMESTER II</small>
+  <h1>Refleksi &amp; Komitmen Guru</h1>
+  <p><b>Bertumbuh Bersama, Mengabdi dengan Hati</b><br>Membangun Budaya Kerja Positif dan Komitmen Guru Islami</p>
+  <p class="hint">Isi formulir di bawah, lalu klik <b>Kirim Jawaban</b>. Anda juga bisa mengunduh salinan atau mencetaknya sebagai PDF.</p>
+
+  <form id="form">
+    <label for="nama">Nama guru</label>
+    <input id="nama" name="Nama" required>
+
+    <label for="jenjang">Jenjang</label>
+    <select id="jenjang" name="Jenjang">
+      <option>TK</option><option>SD</option><option>SMP</option>
+    </select>
+
+    <label for="kelas">Kelas / Mata pelajaran</label>
+    <input id="kelas" name="Kelas / Mata pelajaran">
+
+    <label for="tanggal">Tanggal</label>
+    <input type="date" id="tanggal" name="Tanggal">
+
+    <section>
+      <h2>A. Motivasi dan Makna Pengabdian</h2>
+      <label for="q1">1. Apa yang membuat saya tetap ingin memberikan pengabdian terbaik sebagai guru?</label>
+      <textarea id="q1" name="q1" rows="7" placeholder="Tuliskan refleksi secara mendalam dan konkret..."></textarea>
+
+      <label for="q2">2. Pengalaman apa yang mengingatkan saya bahwa pekerjaan saya bermakna?</label>
+      <textarea id="q2" name="q2" rows="7" placeholder="Tuliskan refleksi secara mendalam dan konkret..."></textarea>
+    </section>
+
+    <section>
+      <h2>B. Amanah, Integritas, dan Keteladanan</h2>
+      <label for="q3">3. Kebiasaan profesional apa yang sudah baik, dan apa yang perlu saya perbaiki?</label>
+      <textarea id="q3" name="q3" rows="7" placeholder="Tuliskan refleksi secara mendalam dan konkret..."></textarea>
+
+      <label for="q4">4. Dalam situasi apa saya perlu lebih konsisten menjadi teladan Islami?</label>
+      <textarea id="q4" name="q4" rows="7" placeholder="Tuliskan refleksi secara mendalam dan konkret..."></textarea>
+    </section>
+
+    <section>
+      <h2>C. Budaya Kerja Positif dan Kolaborasi</h2>
+      <label for="q5">5. Budaya kerja seperti apa yang ingin saya bangun bersama rekan TK, SD, dan SMP?</label>
+      <textarea id="q5" name="q5" rows="7" placeholder="Tuliskan refleksi secara mendalam dan konkret..."></textarea>
+
+      <label for="q6">6. Kontribusi konkret apa yang bisa saya lakukan untuk komunikasi dan kerja sama?</label>
+      <textarea id="q6" name="q6" rows="7" placeholder="Tuliskan refleksi secara mendalam dan konkret..."></textarea>
+    </section>
+
+    <section>
+      <h2>D. Komitmen Semester II</h2>
+      <label for="q7">7. Satu kebiasaan kerja yang akan saya ubah mulai minggu pertama:</label>
+      <textarea id="q7" name="q7" rows="7" placeholder="Tuliskan refleksi secara mendalam dan konkret..."></textarea>
+
+      <label for="q8">8. Satu perubahan praktik pembelajaran yang akan saya lakukan:</label>
+      <textarea id="q8" name="q8" rows="7" placeholder="Tuliskan refleksi secara mendalam dan konkret..."></textarea>
+    </section>
+
+    <section>
+      <h2>Rencana Tindak Lanjut</h2>
+      <label for="mulai">Waktu mulai</label>
+      <input id="mulai" name="Waktu mulai">
+
+      <label for="indikator">Indikator keberhasilan yang dapat diamati</label>
+      <textarea id="indikator" name="Indikator keberhasilan" rows="5"></textarea>
+
+      <label for="dukungan">Dukungan dari rekan, kepala sekolah, atau yayasan</label>
+      <textarea id="dukungan" name="Dukungan yang diperlukan" rows="5"></textarea>
+
+      <label for="evaluasi">Refleksi setelah 3–4 minggu</label>
+      <textarea id="evaluasi" name="Refleksi tindak lanjut" rows="5"></textarea>
+    </section>
+
+    <div class="actions">
+      <button type="button" id="kirim">Kirim Jawaban</button>
+      <button type="button" class="outline" id="unduh">Unduh Salinan (.txt)</button>
+      <button type="button" class="alt" id="cetak">Cetak / Simpan PDF</button>
+    </div>
+    <p id="msg" role="status" aria-live="polite"></p>
+  </form>
+</main>
+
+<script>
+/* ============================================================
+   GANTI DENGAN URL WEB APP ANDA
+   Salin dari: Deploy → Aplikasi web → URL (diakhiri /exec)
+   ============================================================ */
+const WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbyGsNHC9Ki_Dnbg7CLMFhS-sgdJHH4pXtw-kmNWEp8WvaA34JDp1gvglH8jCkGx3JrjDA/exec';
+
+const root = document.querySelector('main');
+const msg  = root.querySelector('#msg');
+
+// Tombol: KIRIM JAWABAN
+root.querySelector('#kirim').addEventListener('click', async () => {
+  const f = root.querySelector('#form');
+
+  if (!f.checkValidity()) {
+    f.reportValidity();
+    return;
+  }
+
+  const pairs = [...new FormData(f).entries()];
+  const obj   = Object.fromEntries(pairs);
+
+  setMsg('Mengirim jawaban...', '');
+
+  try {
+    await fetch(WEBAPP_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(obj)
+    });
+
+    setMsg('✅ Jawaban berhasil dikirim. Terima kasih!', 'ok');
+    root.querySelector('#kirim').textContent = 'Terkirim ✓';
+    root.querySelector('#kirim').disabled = true;
+    root.querySelector('#kirim').style.background = '#6b8f7f';
+  } catch (err) {
+    setMsg('❌ Gagal mengirim. Periksa koneksi internet lalu coba lagi.', 'err');
+  }
+});
+
+// Tombol: UNDUH SALINAN
+root.querySelector('#unduh').addEventListener('click', () => {
+  const f = root.querySelector('#form');
+  const pairs = [...new FormData(f).entries()];
+  const content = 'REFLEKSI DAN KOMITMEN GURU JAYAWINATA\n\n' +
+    pairs.map(([k, v]) => k + '\n' + v).join('\n\n');
+
+  const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+  const url  = URL.createObjectURL(blob);
+  const a    = document.createElement('a');
+  a.href = url;
+  a.download = 'Refleksi_Komitmen_Guru_Jayawinata.txt';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+  setMsg('Salinan .txt berhasil diunduh.', 'ok');
+});
+
+// Tombol: CETAK
+root.querySelector('#cetak').addEventListener('click', () => window.print());
+
+// Utilitas pesan
+function setMsg(text, type) {
+  msg.textContent = text;
+  msg.className = type;
+}
+</script>
+</body>
+</html>
